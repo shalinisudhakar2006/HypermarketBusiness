@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Sakthi Stores | Digital Business Card</title>
+    <meta name="description" content="Digital Business Card for Sri Sakthi Stores - Quality Groceries & Daily Essentials in Tirupur. Owned by S. Sudhakar.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Floating WhatsApp -->
+        <a href="https://wa.me/918098143439" class="floating-whatsapp" target="_blank" aria-label="WhatsApp Us">
+            <i data-lucide="message-circle"></i>
+        </a>
+
+        <!-- Hero Section -->
+        <header class="hero"> 
+            <div class="overlay"></div>
+            <div class="content">
+                <div class="logo-container reveal">
+                    <img src="assets/logo.png" alt="Sri Sakthi Stores Logo" class="logo">
+                </div>
+                <h1 class="shop-name reveal">Sri Sakthi Stores</h1>
+                <p class="tagline reveal">Quality Groceries for Every Home</p>
+                <div class="owner-info reveal">
+                    <span class="owner-label">Owner</span>
+                    <h2 class="owner-name">S. Sudhakar</h2>
+                </div>
+                
+                <div class="hero-actions reveal">
+                    <a href="tel:+918098143439" class="btn btn-primary">
+                        <i data-lucide="phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/918098143439" class="btn btn-whatsapp" target="_blank">
+                        <i data-lucide="message-circle"></i> WhatsApp
+                    </a>
+                    <button class="btn btn-secondary" id="save-contact">
+                        <i data-lucide="user-plus"></i> Save Contact
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- About Section -->
+            <section id="about" class="section reveal">
+                <div class="container">
+                    <h2 class="section-title">About Our Store</h2>
+                    <p class="about-text">
+                        Welcome to <strong>Sri Sakthi Stores</strong>, your trusted neighborhood grocery store in Tirupur. We provide quality groceries, household essentials, fresh products, and daily necessities with friendly customer service and affordable prices.
+                    </p>
+                    <div class="highlights">
+                        <div class="highlight-item">
+                            <i data-lucide="shield-check"></i>
+                            <span>Trusted Local Store</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i data-lucide="award"></i>
+                            <span>Quality Products</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i data-lucide="smile"></i>
+                            <span>Friendly Service</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i data-lucide="tag"></i>
+                            <span>Affordable Prices</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section id="services" class="section reveal secondary-bg">
+                <div class="container">
+                    <h2 class="section-title">Our Offerings</h2>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="icon-wrapper"><i data-lucide="shopping-basket"></i></div>
+                            <h3>Groceries</h3>
+                        </div>
+                        <div class="service-card">
+                            <div class="icon-wrapper"><i data-lucide="wheat"></i></div>
+                            <h3>Rice & Pulses</h3>
+                        </div>
+                        <div class="service-card">
+                            <div class="icon-wrapper"><i data-lucide="home"></i></div>
+                            <h3>Household Essentials</h3>
+                        </div>
+                        <div class="service-card">
+                            <div class="icon-wrapper"><i data-lucide="coffee"></i></div>
+                            <h3>Snacks & Beverages</h3>
+                        </div>
+                        <div class="service-card">
+                            <div class="icon-wrapper"><i data-lucide="milk"></i></div>
+                            <h3>Dairy Products</h3>
+                        </div>
+                        <div class="service-card">
+                            <div class="icon-wrapper"><i data-lucide="check-circle"></i></div>
+                            <h3>Daily Needs</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact & Location -->
+            <section id="contact" class="section reveal">
+                <div class="container">
+                    <h2 class="section-title">Visit Us</h2>
+                    <div class="contact-layout">
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <i data-lucide="user"></i>
+                                <div>
+                                    <label>Owner</label>
+                                    <p>S. Sudhakar</p>
+                                </div>
+                            </div>
+                            <div class="info-item clickable" onclick="window.location.href='tel:+918098143439'">
+                                <i data-lucide="phone-call"></i>
+                                <div>
+                                    <label>Phone</label>
+                                    <p>+91 8098143439</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="map-pin"></i>
+                                <div>
+                                    <label>Address</label>
+                                    <p>Sri Sakthi Stores<br>
+                                    39,2nd Street Jeeva Nagar<br>
+                                    Iduvampalayam,<br>
+                                    Tirupur - 641687, TN, India</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="clock"></i>
+                                <div>
+                                    <label>Business Hours</label>
+                                    <p>Mon - Sun: 6:00 AM – 10:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="location-map">
+                            <div class="map-placeholder">
+                                <i data-lucide="map"></i>
+                                <p>Google Maps View</p>
+                                <a href="https://maps.google.com/?q=11.077331,77.316053&entry=gps&g_st=ac" target="_blank" class="btn btn-outline">
+                                    <i data-lucide="navigation"></i> Get Directions
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Payment Methods -->
+            <section class="section reveal secondary-bg">
+                <div class="container">
+                    <h2 class="section-title">Payment Methods</h2>
+                    <div class="payment-grid">
+                        <div class="payment-card"><i data-lucide="qr-code"></i><span>UPI</span></div>
+                        <div class="payment-card"><i data-lucide="smartphone"></i><span>Google Pay</span></div>
+                        <div class="payment-card"><i data-lucide="smartphone"></i><span>PhonePe</span></div>
+                        <div class="payment-card"><i data-lucide="smartphone"></i><span>Paytm</span></div>
+                        <div class="payment-card"><i data-lucide="banknote"></i><span>Cash</span></div>
+                    </div>
+                    
+                    <div class="payment-qr-container">
+                        <h3>Scan to Pay</h3>
+                        <div class="qr-wrapper">
+                            <img src="assets/payment-qr.jpg" alt="UPI Payment QR" class="payment-qr-img">
+                        </div>
+                        <p class="upi-id">UPI ID: <span>shalini.sudhakar04@okaxis</span></p>
+                        <a href="upi://pay?pa=shalini.sudhakar04@okaxis&pn=Sri%20Sakthi%20Stores" class="btn btn-outline btn-sm">
+                            <i data-lucide="external-link"></i> Pay via UPI App
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QR Code Section -->
+            <section class="section reveal qr-section">
+                <div class="container">
+                    <h2 class="section-title">Connect Instantly</h2>
+                    <div class="qr-container">
+                        <img src="assets/qr-code.png" alt="Scan to Save Contact" class="qr-image">
+                        <div class="qr-overlay-text">Scan to Save Contact</div>
+                    </div>
+                    <div class="qr-actions">
+                        <a href="tel:+918098143439" class="qr-action-btn"><i data-lucide="phone"></i><span>Call</span></a>
+                        <a href="https://wa.me/918098143439" class="qr-action-btn"><i data-lucide="message-square"></i><span>WhatsApp</span></a>
+                        <button class="qr-action-btn" id="save-contact-qr"><i data-lucide="user-plus"></i><span>Save</span></button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2026 Sri Sakthi Stores. All rights reserved.</p>
+                <p class="footer-sub">Owned by S. Sudhakar | +91 8098143439</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
